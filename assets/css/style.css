@@ -1,0 +1,27 @@
+body{
+    background-color: #F2F4F8;
+    font-family: "Trebuchet MS", sans-serif;
+}
+a{
+    text-decoration: none;
+    color: #01132d;
+}
+.hedder{
+    text-align: center;
+    color: #01132d;
+}
+
+.category{
+    text-align: center;
+    background-color: #FFFFFF;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    width: 130px;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 20px 3px;
+    display: inline-block;
+}
+.category-group{
+    margin: auto;
+    width: fit-content;
+}
